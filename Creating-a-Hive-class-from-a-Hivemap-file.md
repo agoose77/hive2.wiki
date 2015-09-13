@@ -20,4 +20,4 @@ from hive_gui.utils import builder_from_hivemap
 builder = builder_from_hivemap(hivemap)
 ```
 
-And then use the [guide on creating Hives from builder functions](Creating-a-Hive-from-a-builder-funtion)
+And then use the [guide on creating Hives from builder functions](Creating-a-Hive-class-from-a-builder-function)
