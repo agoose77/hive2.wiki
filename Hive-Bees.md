@@ -1,7 +1,7 @@
 Hive "bees" can be found within the "hive" module. Each bee has a unique purpose, outlined below:
-* **antenna **- exposes internal input bee to external interface
-* **output **- exposes internal output bee to external interface
-* **entry **- exposes internal input trigger target bee to external interface
+* **antenna** - exposes internal input bee to external interface
+* **output** - exposes internal output bee to external interface
+* **entry** - exposes internal input trigger target bee to external interface
 * **hook**- exposes internal output trigger source bee to external interface
 * **attribute** **- modifiable runtime value exposed to runtime hive
 * **modifier** - triggerable bee that wraps a code segment, provided with current runtime hive as an argument
