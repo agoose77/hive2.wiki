@@ -1,4 +1,4 @@
-A helper function is provided to create a Hive class from a Hivemap file:
+A memoizing helper function is provided to create a Hive class from a Hivemap file:
 ```python
 from hive_gui.utils import class_from_filepath
 
@@ -14,4 +14,4 @@ with open(file_path, "r") as data_file:
     hivemap = model.Hivemap(data_file.read())
 ```
 
-And then proceed to use guide on [Creating-a-Hive-class-from-a-Hivemap-object](creating Hive classes from Hivemap objects).
+And then proceed to use guide on [creating Hive classes from Hivemap objects](Creating-a-Hive-class-from-a-Hivemap-object).
