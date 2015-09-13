@@ -1,6 +1,6 @@
 Every Hive is a composition of [[bees|Bees]], unique components which provide well defined, low-runtime-overhead relationships with one another.
 
-To define a builder function, first declare the function signature. It is important to know [[which type of Hive your requires|Hive-Types]]. 
+To define a builder function, first declare the function signature. **It is important to know [[which type of Hive your requires|Hive-Types]]. **
 
 # Builder types
 ## Meta Hives
