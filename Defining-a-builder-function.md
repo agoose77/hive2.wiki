@@ -31,6 +31,7 @@ def build_my_hive(i, ex, args, meta_args):
     i.value = hive.attribute()
     i.some_input = hive.pull_in(i.value)
 
+    # Here, a switch (if X else Y) depends upon meta_args.some_arg
     if meta_args.some_arg == "Hello World":
         ex.hello_world = hive.antenna(i.some_input)
     else:
