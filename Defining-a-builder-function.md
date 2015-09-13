@@ -1,1 +1,1 @@
-Every Hive is a composition of [bees](Bees), unique components which provide well defined, low-runtime-overhead relationships with one another.
+Every Hive is a composition of `[bees](Bees)`, unique components which provide well defined, low-runtime-overhead relationships with one another.
