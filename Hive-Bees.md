@@ -3,7 +3,7 @@ Hive "bees" can be found within the "hive" module. Each bee has a unique purpose
 * **output** - exposes internal output bee to external interface
 * **entry** - exposes internal input trigger target bee to external interface
 * **hook**- exposes internal output trigger source bee to external interface
-* **attribute** **- modifiable runtime value exposed to runtime hive
+* **attribute** - modifiable runtime value exposed to runtime hive
 * **modifier** - triggerable bee that wraps a code segment, provided with current runtime hive as an argument
 * **triggerable** - triggerable bee that wraps a callable object (class function / triggerfunc)
 * **triggerfunc** - callable bee that raises a trigger
