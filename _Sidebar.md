@@ -6,4 +6,4 @@
 
 ## [Bees](Bees)
 
-## [Defining a builder function] ()
+## [Defining a builder function] (Defining-a-builder-function)
