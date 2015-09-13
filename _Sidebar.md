@@ -4,6 +4,6 @@
 * [From a Hivemap object](Creating-a-Hive-class-from-a-Hivemap-object)
 * [From a builder function](Creating-a-Hive-class-from-a-builder-function)
 
-## [Hive Bees](Hive-Bees)
+## [Bees](Bees)
 
 ## [Defining a builder function] ()
