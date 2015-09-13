@@ -2,7 +2,8 @@ Every Hive is a composition of [[bees|Bees]], unique components which provide we
 
 To define a builder function, first declare the function signature. It is important to know [[which type of Hive your requires|Hive-Types]]. 
 
-# Meta Hives
+# Builder types
+## Meta Hives
 A meta hive requires a builder function and a declarator function.
 
 The declarator function allows the user to accept meta-arguments, defined on a meta-args wrapper:
@@ -38,11 +39,12 @@ def build_my_hive(i, ex, args, meta_args):
 
 For the rest of the builder function, see normal builders below
 
-# Dyna-Hives
+## Dyna-Hives
 Dyna-hives are a special case of Meta-hives, in that they are not instantiated in two calls, but one. Do not use this as an excuse to use only the meta-args wrapper. For every combination of meta-args, the builder function is invoked and a new HiveObject class is created (expensive). Only use meta-args for truly "meta" arguments.
 
-# Normal builders
-Normal hive builders accept three or four arguments:
+## Normal builders
+Normal hive builders accept three or four arguments depending upon whether they involve a bind class
+
 _three argument variety_
 ```python
 def builder(i, ex, args):
@@ -51,3 +53,15 @@ _four argument variety (bind class)_
 ```python
 def builder(cls, i, ex, args):
 ```
+***
+# Wrappers
+Now that we have defined a builder function signature, let's look at how to use the various wrappers provided (i, ex, args).
+
+## The `i` wrapper
+The `i` wrapper is the "internal" wrapper. This is used for the internal workings of a hive. Some [[bees|Bees]] are forced to use this wrapper, as they are not exportable.
+
+## The `ex` wrapper
+The `ex` wrapper is used to define the "external" interface to the Hive. This includes antennae, outputs, hooks and entries. [[Bees|Bees]] defined on this wrapper must implement the `Exportable` mixin class.
+
+## The `args` wrapper
+The `args` wrapper is used to define the runtime arguments that are provided to the Hive class. Specific bees (attribute, property) support resolving the parameter instances assigned to the wrapper at runtime.
