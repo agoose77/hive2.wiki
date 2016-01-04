@@ -5,6 +5,6 @@
 * [From a builder function](Creating-a-Hive-class-from-a-builder-function)
 
 ### [Defining a builder function](Defining-a-builder-function)
-### [Exposing Bind Classes](Exposing-Bind-Classes)
+### [Exposing Bind Classes](Using-A-Bind-Class)
 
 ## [Bees](Bees)
