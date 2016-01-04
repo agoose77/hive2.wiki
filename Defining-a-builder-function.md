@@ -69,3 +69,6 @@ The `ex` wrapper is used to define the "external" interface to the Hive. This in
 
 ## The `args` wrapper
 The `args` wrapper is used to define the runtime arguments that are provided to the Hive class. Specific bees (attribute, property) support resolving the parameter instances assigned to the wrapper at runtime.
+
+## The `meta_args` wrapper
+The `meta_args` (frozen) wrapper contains the values of meta parameters that were provided to the Hive class. In the declarator, the meta_args wrapper is assigned with hive.parameter instances, whilst inside the builder function, the object passed contains the resolved values.
