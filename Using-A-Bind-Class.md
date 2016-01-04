@@ -28,7 +28,7 @@ def build_some_hive(cls, i, ex, args):
 ```
 
 # Methods
-Hive can also expose bind class methods for plugin, socket, triggerable and push[/pull]_in[/out] bees. Currently, one cannot directly expose a method on the ex wrapper, but this may be added in future.
+Hive can also expose bind class methods for plugin, socket, triggerable, triggerfunc and push[/pull]_in[/out] bees. Currently, one cannot directly expose a method on the ex wrapper, but this may be added in future.
 
 ```python
 class BindClass:
