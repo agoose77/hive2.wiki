@@ -59,7 +59,7 @@ def builder(cls, i, ex, args):
 Now that we have defined a builder function signature, let's look at how to use the various wrappers provided (i, ex, args).
 
 ## The `cls` wrapper
-The `cls` wrapper is a special read-only wrapper that wraps a Python class. The wrapper is transparent, apart from wrapping methods in a special Method wrapper, meaning it shouldn't be used for inspection. This wrapper is only provided when the builder is associated with a bind class.
+The `cls` wrapper is a special read-only wrapper that wraps a Python class. The wrapper is transparent, apart from wrapping methods and properties in a special wrapper which means that it shouldn't be used for inspection. This wrapper is only provided when the builder is associated with a bind class.
 
 ## The `i` wrapper
 The `i` wrapper is the "internal" wrapper. This is used for the internal workings of a hive. Some [[bees|Bees]] are forced to use this wrapper, as they are not exportable.
