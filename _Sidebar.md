@@ -8,3 +8,6 @@
 ### [Exposing Bind Classes](Using-A-Bind-Class)
 
 ## [Bees](Bees)
+
+## Binding
+* [Bind Hives](Bind-Hives)
