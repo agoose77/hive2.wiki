@@ -23,7 +23,7 @@ To use a bind hive, a `BindInfo` object must be created, with the following argu
 To avoid writing two separate hives each time, declaring the respective socket/plugins twice, a `BindClassDefinition` object can be used. The `BindClassDefinition` helper supports plugin forwarding (with the ability to depend upon a meta arg parameter). The `build(name)` method returns a `BindClassFactory` instance, which provides the ability to create a full external/environment hive or the external/internal builders, declarators [as decorators or functions] and bind classes. 
 
 ## An example definition usage
-```
+```python
 # Create some bind hive
 definition = BindClassDefinition()
 
