@@ -5,7 +5,7 @@ Hive can expose and access attributes on the builder class using the hive.proper
 If the builder class defines an attribute using the property descriptor (`@property`) then the `cls` reference argument will provide a hive.property bee when accessing it as an attribute. The hive.return_type decorator can be used to provide type information:
 
 ```python
-class BindClass:
+class BuilderClass:
 
     @property
     @hive.return_type("str")
@@ -31,7 +31,7 @@ def build_some_hive(cls, i, ex, args):
 Hive can also expose builder class methods for [plugin, socket](Sockets-And-Plugins), triggerable, triggerfunc and push[/pull]_in[/out] bees. Currently, one cannot directly expose a method on the ex wrapper, but this may be added in future.
 
 ```python
-class BindClass:
+class BuilderClass:
 
     @hive.types(name="str")
     def some_method(self, name):
