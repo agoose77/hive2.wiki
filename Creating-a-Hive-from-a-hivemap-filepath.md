@@ -14,4 +14,4 @@ with open(file_path, "r") as data_file:
     hivemap = model.Hivemap(data_file.read())
 ```
 
-And then proceed to use guide on [creating Hive classes from Hivemap objects](Creating-a-Hive-class-from-a-Hivemap-object).
+And then proceed to use guide on [creating Hives from Hivemaps](Creating-a-Hive-from-a-Hivemap).
