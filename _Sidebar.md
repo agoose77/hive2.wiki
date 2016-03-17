@@ -8,8 +8,8 @@
 ### [Exposing Builder Classes](Using-A-Builder-Class)
 
 ## Hive Types
-* [Meta hives](Meta-Hives)
-* [Dyna hives](Dyna-Hives)
+* [Meta hives](Meta-Hive)
+* [Dyna hives](Dyna-Hive)
 
 ## [Bees](Bees)
 
