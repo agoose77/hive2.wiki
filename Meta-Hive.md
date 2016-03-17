@@ -8,7 +8,7 @@ A declarator function is provided with a single argument; the meta-args wrapper,
 def some_declarator(meta_args):
     meta_args.some_arg = hive.parameter("str")
     meta_args.some_other_arg = hive.parameter("int", 1)
-    meta_args.some_final_arg = hive.parameter("bool", False, {False})
+    meta_args.some_final_arg = hive.parameter(data_type="bool", start_value=False, options={False})
 ```
 In the above example, a declarator defines three parameters. "some_arg" is a required parameter, whilst the latter two arguments (as all Hive wrappers (i, ex, args, meta-args) are order dependent) are optional, as they define default values. "some_final_arg" also defines a restricted set of possible values, which, in this case, means it can only be set to `False` (its default).
 
@@ -18,6 +18,15 @@ The meta-hive builder receives an additional argument `meta_args` containing the
 def some_builder(i, ex, args, meta_args):
     for index in range(meta_args.some_other_arg):
         setattr(args, "some_arg_{}".format(index), hive.parameter("str"))
+
+    i.value = hive.attribute("str")
+    i.some_input = hive.pull_in(i.value)
+
+    # Here, a switch (if X else Y) depends upon meta_args.some_arg
+    if meta_args.some_arg == "Hello World":
+        ex.hello_world = hive.antenna(i.some_input)
+    else:
+        ex.some_input = hive.antenna(i.some_input)       
 ```
 
 # The class factory
