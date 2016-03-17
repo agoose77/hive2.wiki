@@ -1,1 +1,3 @@
-Welcome to the hive2 wiki!
+Welcome to the Hive2 wiki!
+
+To get started, head to the (getting started guide)[getting-started].
