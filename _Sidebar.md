@@ -1,5 +1,5 @@
 # Python API
-## Creating Hive Classes From
+## Creating Hives From
 * [Filepath](Creating-a-Hive-from-a-hivemap-filepath)
 * [Hivemap object](Creating-a-Hive-from-a-hivemap)
 * [Builder Function](Creating-a-Hive-from-a-builder-function)
