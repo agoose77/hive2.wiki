@@ -5,12 +5,12 @@ To perform matchmaking, a socket or plugin must define an [identifier](Identifie
 
 # Policy
 Sockets and plugins can define a policy which dictates whether or not a particular socket / plugin can be received / provided multiple times. The various policy types are as follows:
-* SingleRequired - a single plugin/socket must be received/supplied.
-* SingleOptional - a single plugin/socket can be received/supplied at most.
-* MultipleRequired - at least one plugin/socket must be received/supplied.
-* MultipleOptional - any number of plugins/sockets can be received/supplied.
+* **`SingleRequired`** - a single plugin/socket must be received/supplied.
+* **`SingleOptional`** - a single plugin/socket can be received/supplied at most.
+* **`MultipleRequired`** - at least one plugin/socket must be received/supplied.
+* **`MultipleOptional`** - any number of plugins/sockets can be received/supplied.
 
-By default, sockets implement the SingleRequired policy, and plugins implement the MultipleOptional policy.
+By default, sockets implement the `SingleRequired` policy, and plugins implement the `MultipleOptional` policy.
 To provide a policy, declare the bee as follows:
 
 ```python
