@@ -12,6 +12,7 @@
 ## [Exposing Builder Classes](Using-A-Builder-Class)
 
 ## [Bees](Bees)
+* [Sockets and Plugins](Sockets-and-Plugins)
 
 ## Binding
 * [Bind Hives](Bind-Hives)
