@@ -39,6 +39,7 @@ MyHive = hive.hive("MyHive", builder)
 
 my_hive = MyHive()
 my_hive.trigger_modifier()
-
+```
+```
 >> This hive is: <MyHive ...>
 ```
