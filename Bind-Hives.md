@@ -6,7 +6,7 @@ A bind hive can be manually declared by creating an "external hive" (meta/dyna o
 
 Fortunately, there is an API to make this simpler.
 
-# Low level API
+## Low level API
 To capture plugins, the external bind class must define a method (exposed by a plugin with the identifier `"bind.get_plugins"`) which returns a dictionary mapping (plugin identifier to plugin). If configuration information is also required, a similar setup must be written, with a `"bind.get_config"` plugin.
 
 An environment hive must then be defined, whose bind class accepts a `BindContext` instance as an initialiser argument.
@@ -19,7 +19,7 @@ To use a bind hive, a `BindInfo` object must be created, with the following argu
 1. External Hive - the external hive class
 1. Environment Hive Getter - a function which accepts the external hive's meta_args frozen wrapper, and returns either None or the environment hive class.
 
-# Hive level API
+## High level API
 To avoid writing two separate hives each time, declaring the respective socket/plugins twice, a `BindClassDefinition` object can be used. The `BindClassDefinition` helper supports plugin forwarding (with the ability to depend upon a meta arg parameter). The `build(name)` method returns a `BindClassFactory` instance, which provides the ability to create a full external/environment hive or the external/internal builders, declarators [as decorators or functions] and bind classes. 
 
 ## An example definition usage
