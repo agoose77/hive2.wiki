@@ -7,9 +7,9 @@ A bind hive can be manually declared by creating an "external hive" (meta/dyna o
 Fortunately, there is an API to make this simpler.
 
 # Low level API
-To capture plugins, the external bind class must define a method (exposed by a plugin with the identifier "bind.get_plugins") which returns a dictionary mapping (plugin identifier to plugin). If configuration information is also required, a similar setup must be written, with a "bind.get_config" plugin.
+To capture plugins, the external bind class must define a method (exposed by a plugin with the identifier `"bind.get_plugins"`) which returns a dictionary mapping (plugin identifier to plugin). If configuration information is also required, a similar setup must be written, with a `"bind.get_config"` plugin.
 
-An environment hive must then be defined, whose bind class accepts a BindContext instance as an initialiser argument.
+An environment hive must then be defined, whose bind class accepts a `BindContext` instance as an initialiser argument.
 This context contains the plugin instances and configuration dictionary from the external hive. The environment hive must then redeclare the plugins and use the bind information to complete the bind hive pair.
 
 The rest of the process is done by the Instantiator hive, which provides an API for instantiating a specific hive within the bind hive environment, and keeps track of active instances.
