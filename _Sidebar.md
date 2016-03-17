@@ -7,7 +7,7 @@
 ### [Defining Builder Functions](Defining-a-builder-function)
 ### [Exposing Builder Classes](Using-A-Builder-Class)
 
-## Hive Types
+## [Hive Types](Hive-Types)
 * [Basic hives](Basic-Hive)
 * [Meta hives](Meta-Hive)
 * [Dyna hives](Dyna-Hive)
