@@ -4,7 +4,7 @@ Meta-hives, like [dyna-hives](Dyna-Hive), use a __declarator__ function, to conf
 
 # Declarator
 A declarator function is provided with a single argument; the meta-args wrapper, to configure with `Parameter` instances:
-```
+```python
 def some_declarator(meta_args):
     meta_args.some_arg = hive.Parameter("str")
     meta_args.some_other_arg = hive.Parameter("int", 1)
