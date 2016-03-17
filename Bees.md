@@ -7,8 +7,8 @@ Hive "bees" can be found within the "hive" module. Each bee has a unique purpose
 * **modifier** - triggerable bee that wraps a code segment, provided with current runtime hive as an argument
 * **triggerable** - triggerable bee that wraps a callable object (class function / triggerfunc)
 * **triggerfunc** - callable bee that raises a trigger
-* **plugin** - exposes source for callable function to external interface
-* **socket** - exposes target for callable function to external interface
+* **plugin** - exposes source for callable function to external interface (see [Sockets-And-Plugins])
+* **socket** - exposes target for callable function to external interface (see [Sockets-And-Plugins])
 * **property** - interface to class attribute exposed to runtime hive
 * **pull_in** - exposes pull input interface to stateful bee (e.g attribute, property)
 * **push_in** - exposes push input interface to stateful bee (e.g attribute, property)
