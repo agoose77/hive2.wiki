@@ -8,6 +8,7 @@
 ### [Exposing Builder Classes](Using-A-Builder-Class)
 
 ## Hive Types
+* [Basic hives](Basic-Hive)
 * [Meta hives](Meta-Hive)
 * [Dyna hives](Dyna-Hive)
 
