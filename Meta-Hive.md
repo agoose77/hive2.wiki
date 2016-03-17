@@ -16,14 +16,15 @@ In the above example, a declarator defines three parameters. "some_arg" is a req
 The meta-hive builder receives an additional argument `meta_args` containing the resolved values of the meta-args wrapper. These values can then be used in branches inside the builder function:
 ```python
 def some_builder(i, ex, args, meta_args):
+    # Set an arbitrary number of args
     for index in range(meta_args.some_other_arg):
         setattr(args, "some_arg_{}".format(index), hive.parameter("str"))
 
+    # Here, a switch (if X else Y) depends upon meta_args.some_arg
     i.value = hive.attribute("str")
     i.some_input = hive.pull_in(i.value)
-
-    # Here, a switch (if X else Y) depends upon meta_args.some_arg
-    if meta_args.some_arg == "Hello World":
+    # Here, a switch (if X else Y) depends upon meta_args.some_arg. Could also use setattr(ex, meta_args.some_arg, ...)
+    if meta_args.some_arg == "Hello World"
         ex.hello_world = hive.antenna(i.some_input)
     else:
         ex.some_input = hive.antenna(i.some_input)       
