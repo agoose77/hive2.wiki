@@ -12,6 +12,11 @@ def some_declarator(meta_args):
 ```
 In the above example, a declarator defines three parameters. "some_arg" is a required parameter, whilst the latter two arguments (as all Hive wrappers (i, ex, args, meta-args) are order dependent) are optional, as they define default values. "some_final_arg" also defines a restricted set of possible values, which, in this case, means it can only be set to `False` (its default).
 
+
+# The `meta_args` wrapper
+The `meta_args` (frozen) wrapper contains the values of meta parameters that were provided to the Hive class. In the declarator, the meta_args wrapper is assigned with hive.parameter instances, whilst inside the builder function, the object passed contains the resolved values.
+
+
 # Builder
 The meta-hive builder receives an additional argument `meta_args` containing the resolved values of the meta-args wrapper. These values can then be used in branches inside the builder function:
 ```python
