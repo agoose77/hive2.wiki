@@ -23,7 +23,8 @@ def some_builder(i, ex, args, meta_args):
     # Here, a switch (if X else Y) depends upon meta_args.some_arg
     i.value = hive.attribute("str")
     i.some_input = hive.pull_in(i.value)
-    # Here, a switch (if X else Y) depends upon meta_args.some_arg. Could also use setattr(ex, meta_args.some_arg, ...)
+
+    # Could also use setattr(ex, meta_args.some_arg, ...)
     if meta_args.some_arg == "Hello World"
         ex.hello_world = hive.antenna(i.some_input)
     else:
