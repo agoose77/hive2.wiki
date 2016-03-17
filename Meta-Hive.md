@@ -31,6 +31,10 @@ def some_builder(i, ex, args, meta_args):
         ex.some_input = hive.antenna(i.some_input)       
 ```
 
+If the meta hive also has a bind class, prepend the cls argument to the function signature:
+```python
+def some_builder(cls, i, ex, args, meta_args)
+```
 # The class factory
 Finally, a class factory function (`hive.meta_hive`) is called to produce a class:
 ```python
