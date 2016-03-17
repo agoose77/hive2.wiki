@@ -14,4 +14,4 @@ hivemap = ...
 builder = builder_from_hivemap(hivemap)
 ```
 
-And then use the [guide on creating Hives from builder functions](Creating-a-Hive-class-from-a-builder-function)
+And then use the [basic hive guide](Basic-Hive) to use the builder function to create a Hive.
