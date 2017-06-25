@@ -1,4 +1,9 @@
-# Python API
+# Development
+## TODOs
+
+# Usage
+## [Style Guide](Style-Guide)
+
 ## Loading from GUI
 * [From Filepath](Creating-a-Hive-from-a-hivemap-filepath)
 * [From Hivemap Instance](Creating-a-Hive-from-a-hivemap)
