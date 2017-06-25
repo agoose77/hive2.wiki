@@ -3,6 +3,7 @@
 
 # Usage
 ## [Style Guide](Style-Guide)
+## [Typing](Typing)
 
 ## Loading from GUI
 * [From Filepath](Creating-a-Hive-from-a-hivemap-filepath)
