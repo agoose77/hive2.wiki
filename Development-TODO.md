@@ -4,3 +4,4 @@
 4. Opt-out of prompt for meta-configuration of nodes which have defaults
 5. How to resolve the typing of "interface/trait" vs explicit type
  * How to restrict types to valid list, but maintain future extensibility for custom types
+ * validate list variables and other composite types if future interface-typing system used, in GUI
