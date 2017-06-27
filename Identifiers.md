@@ -8,47 +8,47 @@ Data types and socket/plugin identifiers make use of an identifier syntax. Inter
     </tr>
     <tr>
 	<td>A simple identifier </td>
-	<td>`'some_id'`</td>
-	<td>represents a type `some_id`</td>
+	<td><code>'some_id'</code></td>
+	<td>represents a type <code>some_id</code></td>
 </tr>
 <tr>
 	<td>A complex identifier </td>
-	<td>`'some_id.other_id'`</td>
-	<td>represents a specialised variant of `some_id` (`other_id`)</td>
+	<td><code>'some_id.other_id'</code></td>
+	<td>represents a specialised variant of <code>some_id</code> (<code>other_id</code>)</td>
 </tr>
 <tr>
 	<td>A empty identifier </td>
-	<td>`''`</td>
-	<td>represents an any type. Optionally given as `'?'`.</td>
+	<td><code>''</code></td>
+	<td>represents an any type. Optionally given as <code>'?'</code>.</td>
 </tr>
 <tr>
 	<td>A typed container </td>
-	<td>`'list[int]'`</td>
+	<td><code>'list[int]'</code></td>
 	<td>represents a list of ints</td>
 </tr>
 <tr>
 	<td>An untyped container </td>
-	<td>`'list[?]'`</td>
+	<td><code>'list[?]'</code></td>
 	<td>represents a list of some object. Optionally can just use simple identifier syntax &dagger;.</td>
 </tr>
 <tr>
 	<td>A typed mapping </td>
-	<td>`'dict[int->str]'`</td>
+	<td><code>'dict[int->str]'</code></td>
 	<td>represents a dict mapping ints to strings</td>
 </tr>
 <tr>
 	<td>A typed key mapping </td>
-	<td>`'dict[int->?]'`</td>
+	<td><code>'dict[int->?]'</code></td>
 	<td>represents a dict mapping ints to any type</td>
 </tr>
 <tr>
 	<td>A typed value mapping </td>
-	<td>`'dict[?->str]'`</td>
+	<td><code>'dict[?->str]'</code></td>
 	<td>represents a dict mapping any type to strings</td>
 </tr>
 <tr>
 	<td>An untyped mapping </td>
-	<td>`'dict[?->?]'`</td>
+	<td><code>'dict[?->?]'</code></td>
 	<td>represents a dict mapping any type to any type. Optionally can just use simple identifier syntax &dagger;.</td>
 </tr>
 </table>
