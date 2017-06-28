@@ -6,3 +6,4 @@
  * How to restrict types to valid list, but maintain future extensibility for custom types
  * validate list variables and other composite types if future interface-typing system used, in GUI
 6. Improve repr methods
+7. Be more consistent hiding state of bees
