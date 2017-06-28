@@ -1,7 +1,7 @@
 In Hive, sockets and plugins are used to provide system-wide functionality, and to share features between nodes. A particular feature - matchmaking - enables Hives to find and declare plugins and sockets without explicit connection to others, which provides a wider range of possible system designs than an explicit model would support alone. 
 
 A socket is a bee which receives a function from a plugin, and a plugin is a bee which provides a socket with a function.
-To perform matchmaking, a socket or plugin must define an [identifier](Identifiers) and optionally a policy.
+To perform matchmaking, a socket or plugin must define a [Typing](data type) and optionally a policy.
 
 # Policy
 Sockets and plugins can define a policy which dictates whether or not a particular socket / plugin can be received / provided multiple times. The various policy types are as follows:
