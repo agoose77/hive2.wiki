@@ -4,7 +4,7 @@ A socket is a bee which receives a function from a plugin, and a plugin is a bee
 Sockets and plugins can be connected manually, or automatically using an identifier and policy system.
 
 # Matchmaking
-To perform matchmaking, a socket or plugin must define a (Typing)[data type] and optionally a policy.
+To perform matchmaking, a socket or plugin must define a [data type](Typing) and optionally a policy.
 
 ## Identifier
 Similarly to a type string, an identifier string is used to indicate an alias under which sockets and plugins are matched automatically. The data type associated with a given plugin and socket is the final compatibility requirement before a connection can be made.
