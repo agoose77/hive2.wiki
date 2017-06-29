@@ -1,5 +1,6 @@
-# Development
-## [TODOs](Development-TODO)
+# Development & Design
+* [TODOs](Development-TODO)
+* [The Hive Model](The-Hive-Model)
 
 # Usage
 ## [Style Guide](Style-Guide)
