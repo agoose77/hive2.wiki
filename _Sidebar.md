@@ -10,12 +10,11 @@
 * [From Filepath](Creating-a-Hive-from-a-hivemap-filepath)
 * [From Hivemap Instance](Creating-a-Hive-from-a-hivemap)
 
-### [Hive Types](Hive-Types)
+### [Declaring Hives](Hive-Types)
 * [Basic hives](Basic-Hive)
 * [Meta hives](Meta-Hive)
 * [Dyna hives](Dyna-Hive)
-
-* [Exposing Builder Classes](Using-A-Builder-Class)
+* [Integrating Python classes](Using-a-builder-class)
 
 ### [Bees](Bees)
 * [Sockets and Plugins](Sockets-and-Plugins)
