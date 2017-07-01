@@ -14,7 +14,7 @@
 * [Basic hives](Basic-Hive)
 * [Meta hives](Meta-Hive)
 * [Dyna hives](Dyna-Hive)
-* [Integrating Python classes](Using-a-builder-class)
+* [Integrating Python classes](Using-a-drone-class)
 
 ### [Bees](Bees)
 * [Sockets and Plugins](Sockets-and-Plugins)
